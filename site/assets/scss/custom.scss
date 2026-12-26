@@ -1,0 +1,24 @@
+/* Publication lists on the About page. */
+.article-content {
+    :is(#conference-papers, #preprints) {
+        font-size: 1.1em;
+        margin: 1.4em 0 .7em;
+        padding: 0;
+        border: none;
+    }
+    :is(#conference-papers, #preprints) + ol {
+        padding-inline-start: 1.6em;
+        font-size: .92em;
+        line-height: 1.7;
+        color: var(--card-text-color-secondary);
+        li { margin: 0 0 1.3em; padding-inline-start: .25em; }
+        li::marker { font-variant-numeric: tabular-nums; }
+        strong { color: var(--card-text-color-main); }
+        li > a:first-child {
+            font-size: 1.1em;
+            font-weight: 700;
+            color: var(--accent-color);
+            overflow-wrap: anywhere;
+        }
+    }
+}
