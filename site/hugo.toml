@@ -1,0 +1,34 @@
+# GitHub Actions 构建时自动使用 Pages 提供的网址。
+baseURL = "https://huangfu170.github.io/"
+title = "yxhuangfu的摸鱼时光"
+theme = "stack"
+disablePathToLower = true
+defaultContentLanguage = "zh"
+locale = "zh-CN"
+hasCJKLanguage = true
+timeZone = "Asia/Shanghai"
+enableRobotsTXT = true
+
+[permalinks]
+  post = "/p/:slug/"
+  page = "/:slug/"
+
+[params.sidebar]
+  subtitle = "一名算法工程师的零散记录"
+
+[params.comments]
+  enabled = false
+
+[params.widgets]
+  homepage = [{ type = "search" }, { type = "categories" }, { type = "tag-cloud" }]
+  page = [{ type = "toc" }]
+
+[markup.highlight]
+  noClasses = false
+  tabWidth = 4
+
+[markup.goldmark.extensions.passthrough]
+  enable = true
+  [markup.goldmark.extensions.passthrough.delimiters]
+    block = [['$$', '$$'], ['\[', '\]']]
+    inline = [['\(', '\)']]
