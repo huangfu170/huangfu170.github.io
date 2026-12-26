@@ -1,7 +1,8 @@
 ---
 title: 关于我
 slug: about
-layout: about
+toc: false
+readingTime: false
 summary: 我是 yxhuangfu，一名算法工程师。这里放一些计算机视觉和多模态学习的笔记。
 menu:
   main:
