@@ -11,10 +11,10 @@
         font-size: .92em;
         line-height: 1.7;
         color: var(--card-text-color-secondary);
-        li { margin: 0 0 1.3em; padding-inline-start: .25em; }
+        li { margin: 0 0 1em; padding-inline-start: .25em; }
         li::marker { font-variant-numeric: tabular-nums; }
         strong { color: var(--card-text-color-main); }
-        li > a:first-child {
+        li > strong:first-child {
             font-size: 1.1em;
             font-weight: 700;
             color: var(--accent-color);
